@@ -1,0 +1,11 @@
+.git
+.gitignore
+README.md
+Dockerfile
+docker-compose.yml
+.gradle
+build
+!build/libs/*.jar
+.idea
+*.iml
+.vscode
